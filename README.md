@@ -14,6 +14,12 @@ Requiere Android 8.1 o superior.
 
 La app comprueba `version.json` de este repositorio al abrir. Si hay una versión nueva, la descarga sola (desde `a-leer.apk.b64`, que la app decodifica) y abre el instalador: solo hay que pulsar «Instalar». No borres el archivo `.b64`: es el que usa la actualización automática.
 
+## Novedades v1.8.1
+
+- **Habitaciones tipo Pou con flechas laterales:** en el inicio ya no hay botón de casita; hay dos flechas grandes en los bordes. Navegación por habitaciones: inicio/niveles ↔ casita ↔ WC/baño ↔ dormitorio con cama ↔ zona de jugar ↔ cocina con contenedores de reciclaje. Cada habitación es pantalla completa opaca con su fondo ilustrado (ya no se ven las vocales por detrás, ni al bañar ni al reciclar), el búho dentro y acciones tocando imágenes.
+- **WC:** el búho queda dentro de la bañera, con el frente de la bañera y las burbujas delante/abajo y la cabeza visible.
+- **Barras de estado claras:** horizontales arriba, con icono dibujado y relleno de color bien visible según nivel.
+
 ## Novedades v1.8
 
 - **Voz natural pregrabada:** el búho habla con voz femenina española de cuentacuentos en vocales, abecedario, sílabas, palabras, frases, números, colores, animales y sus frases. La voz sintética de la tablet solo queda para decir el nombre del niño y textos no pregrabados.
