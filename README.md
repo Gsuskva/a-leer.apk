@@ -14,6 +14,10 @@ Requiere Android 8.1 o superior.
 
 La app comprueba `version.json` de este repositorio al abrir. Si hay una versión nueva, la descarga sola (desde `a-leer.apk.b64`, que la app decodifica) y abre el instalador: solo hay que pulsar «Instalar». No borres el archivo `.b64`: es el que usa la actualización automática.
 
+## Novedades v1.9.0
+
+- **Eco del salón arreglado:** el búho repite lo que dice el niño con voz aguda, sin pastilla de texto; solo un iconito discreto de micrófono junto al búho.
+
 ## Novedades v1.8.9
 
 - **Cocina con frigorífico:** fuera la ventana, reloj en la pared con la hora real y frigorífico dibujado junto al búho, con imanes y un dibujo pegado. Tócalo y se abre enseñando leche, manzanas, fresas y queso dentro, con huevos en la puerta; tócalo otra vez y se cierra.
