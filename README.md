@@ -14,6 +14,11 @@ Requiere Android 8.1 o superior.
 
 La app comprueba `version.json` de este repositorio al abrir. Si hay una versión nueva, la descarga sola (desde `a-leer.apk.b64`, que la app decodifica) y abre el instalador: solo hay que pulsar «Instalar». No borres el archivo `.b64`: es el que usa la actualización automática.
 
+## Novedades v1.8.7
+
+- **Menú sin solapes:** niveles en filas de 3 tarjetas que se deslizan con el dedo hacia abajo, con indicador «Desliza para ver más niveles». Las flechas laterales ya no tapan tarjetas y el título y las estrellas se leen bien.
+- **Padres moderno:** tarjeta redondeada con degradado, niveles como tarjetas de colores con su progreso y opciones con iconos y botones grandes redondeados. Todas las opciones de siempre.
+
 ## Novedades v1.8.6
 
 - **El búho repite en el salón:** como Talking Tom, escucha lo que dice el niño y lo repite con voz aguda y divertida moviendo el pico. Solo en el salón, con indicador «Te escucho…»; el audio se queda en la tablet, no se guarda ni se envía, y la música se pausa mientras escucha y repite.
