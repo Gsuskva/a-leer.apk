@@ -14,6 +14,10 @@ Requiere Android 8.1 o superior.
 
 La app comprueba `version.json` de este repositorio al abrir. Si hay una versión nueva, la descarga sola (desde `a-leer.apk.b64`, que la app decodifica) y abre el instalador: solo hay que pulsar «Instalar». No borres el archivo `.b64`: es el que usa la actualización automática.
 
+## Novedades v1.8.2
+
+- **Voz natural también en la casita:** saludos de cada habitación, pedir comida/sueño/baño/juego cuando una barra está baja, gracias al comer, bañarse, dormir y jugar, y felicitación/pista al reciclar, todo con la misma voz pregrabada. Paquete de voz v2 (572 locuciones): la app lo descarga una vez al abrir, con progreso en el menú.
+
 ## Novedades v1.8.1
 
 - **Habitaciones tipo Pou con flechas laterales:** en el inicio ya no hay botón de casita; hay dos flechas grandes en los bordes. Navegación por habitaciones: inicio/niveles ↔ casita ↔ WC/baño ↔ dormitorio con cama ↔ zona de jugar ↔ cocina con contenedores de reciclaje. Cada habitación es pantalla completa opaca con su fondo ilustrado (ya no se ven las vocales por detrás, ni al bañar ni al reciclar), el búho dentro y acciones tocando imágenes.
@@ -23,7 +27,7 @@ La app comprueba `version.json` de este repositorio al abrir. Si hay una versió
 ## Novedades v1.8
 
 - **Voz natural pregrabada:** el búho habla con voz femenina española de cuentacuentos en vocales, abecedario, sílabas, palabras, frases, números, colores, animales y sus frases. La voz sintética de la tablet solo queda para decir el nombre del niño y textos no pregrabados.
-- **Cómo llega la voz:** las 543 locuciones no caben en la APK que se sube a GitHub, así que van en la carpeta `voice/` de este repo, en trozos (`voice-00.b64` … `voice-07.b64` + `manifest.json`). Al abrir la app tras actualizar, los descarga una sola vez con una pastilla de progreso en el menú («Preparando mi voz de cuento…»), verifica su integridad (SHA-256), los guarda dentro de la tablet y desde entonces la voz funciona sin conexión. Mientras descarga, la app sigue usable con la voz de la tablet. **No borres la carpeta `voice/`**: sin ella, una instalación nueva no tendría voz natural.
+- **Cómo llega la voz:** las 572 locuciones no caben en la APK que se sube a GitHub, así que van en la carpeta `voice/` de este repo, en trozos (`voice-00.b64` … `voice-07.b64` + `manifest.json`). Al abrir la app tras actualizar, los descarga una sola vez con una pastilla de progreso en el menú («Preparando mi voz de cuento…»), verifica su integridad (SHA-256), los guarda dentro de la tablet y desde entonces la voz funciona sin conexión. Mientras descarga, la app sigue usable con la voz de la tablet. **No borres la carpeta `voice/`**: sin ella, una instalación nueva no tendría voz natural.
 - Se mantiene todo lo anterior: casita tamagotchi con reciclaje, gráfico mejorado, 8 niveles con desbloqueo progresivo, escucha automática, armario del búho, música, celebración con corona y app de inicio.
 
 ## Novedades v1.7
