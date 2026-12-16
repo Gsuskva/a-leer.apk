@@ -14,6 +14,10 @@ Requiere Android 8.1 o superior.
 
 La app comprueba `version.json` de este repositorio al abrir. Si hay una versión nueva, la descarga sola (desde `a-leer.apk.b64`, que la app decodifica) y abre el instalador: solo hay que pulsar «Instalar». No borres el archivo `.b64`: es el que usa la actualización automática.
 
+## Novedades v1.8.8
+
+- **Esponja en su sitio:** abajo a la izquierda, junto a la bañera, grande y en su jabonera con un halo que late para que se vea. Se coge con el dedo para frotar y limpiar al búho y al soltarla vuelve sola a su sitio, sin quedar tapada por la flecha ni por las barras.
+
 ## Novedades v1.8.7
 
 - **Menú sin solapes:** niveles en filas de 3 tarjetas que se deslizan con el dedo hacia abajo, con indicador «Desliza para ver más niveles». Las flechas laterales ya no tapan tarjetas y el título y las estrellas se leen bien.
