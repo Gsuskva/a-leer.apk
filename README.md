@@ -14,6 +14,13 @@ Requiere Android 8.1 o superior.
 
 La app comprueba `version.json` de este repositorio al abrir. Si hay una versión nueva, la descarga sola (desde `a-leer.apk.b64`, que la app decodifica) y abre el instalador: solo hay que pulsar «Instalar». No borres el archivo `.b64`: es el que usa la actualización automática.
 
+## Novedades v1.9.1
+
+- **Números hasta el 50**, con manzanas para contar en grupos de 10.
+- **Palabras sencillas:** fuera «wifi» y otros ejemplos difíciles; ejemplos concretos para 5 años.
+- **Grabar el nombre** en Padres: se graba con el micrófono de la tablet, se guarda solo en la app y suena dentro de los saludos con la misma voz.
+- Misma voz de siempre, con pronunciación pulida en palabras dudosas.
+
 ## Novedades v1.9.0
 
 - **Eco del salón arreglado:** el búho repite lo que dice el niño con voz aguda, sin pastilla de texto; solo un iconito discreto de micrófono junto al búho.
