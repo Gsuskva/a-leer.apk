@@ -59,9 +59,15 @@ repositorio:
 }
 ```
 
-Si el `versionCode` publicado es mayor que el instalado, aparece en el
-menú el aviso «🎁 Hay una versión nueva». Al tocarlo, la app descarga el
-archivo de `apkUrl`, lo decodifica y lanza el instalador de Android.
+Si el `versionCode` publicado es mayor que el instalado, la app
+**descarga sola la versión nueva en segundo plano**, con el progreso en
+pantalla, la decodifica y abre el instalador de Android. Solo hay que
+pulsar **«Instalar»**: Android exige esa confirmación en apps fuera de
+Google Play (la instalación 100% silenciosa solo existe en Play Store,
+con root o como administrador del dispositivo). Si el sistema pide
+permiso, en ⚙️ Padres → «📦 Permitir instalar actualizaciones» se activa
+«Permitir desde esta fuente» para ¡A leer!. Si la descarga interna
+falla, la app abre el enlace en el navegador como alternativa.
 Instalar encima conserva las estrellas, el armario y la foto. Si no hay
 internet o el archivo no responde, la app sigue funcionando en silencio,
 sin errores para el niño. En ⚙️ Padres hay también un botón
