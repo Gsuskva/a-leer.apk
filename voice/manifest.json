@@ -1,8 +1,8 @@
 {
- "version": 1,
- "count": 543,
- "totalBytes": 5249699,
- "sha256": "23cc5bfa33e99ff2e5fdb9d525b130c4c05793fa773fc79b16c14d0a232a5166",
+ "version": 2,
+ "count": 572,
+ "totalBytes": 5595541,
+ "sha256": "396bc16f607b82c77e7370bcfd79d4518cc2aa8b510f6f1c959bcae730480896",
  "chunks": [
   "voice-00.b64",
   "voice-01.b64",
@@ -13,5 +13,5 @@
   "voice-06.b64",
   "voice-07.b64"
  ],
- "notas": "Paquete de voz natural de ¡A leer!: 543 locuciones OGG en trozos base64. La app lo descarga una vez, verifica SHA-256 y lo guarda en la tablet; despues funciona sin conexion. No borrar: sin estos archivos la app usa la voz TTS de la tablet."
+ "notas": "Paquete de voz natural de ¡A leer! v2: 572 locuciones OGG (incluye casita/habitaciones) en trozos base64. La app lo descarga una vez, verifica SHA-256 y lo guarda en la tablet; despues funciona sin conexion. No borrar."
 }
