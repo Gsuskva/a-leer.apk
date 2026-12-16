@@ -14,6 +14,12 @@ Requiere Android 8.1 o superior.
 
 La app comprueba `version.json` de este repositorio al abrir. Si hay una versión nueva, la descarga sola (desde `a-leer.apk.b64`, que la app decodifica) y abre el instalador: solo hay que pulsar «Instalar». No borres el archivo `.b64`: es el que usa la actualización automática.
 
+## Novedades v1.8.6
+
+- **El búho repite en el salón:** como Talking Tom, escucha lo que dice el niño y lo repite con voz aguda y divertida moviendo el pico. Solo en el salón, con indicador «Te escucho…»; el audio se queda en la tablet, no se guarda ni se envía, y la música se pausa mientras escucha y repite.
+- **Salón decorado:** sofá con cojines, planta, cuadro, reloj con la hora real, lámpara de pie, estanterías con libros y juguetes, alfombra y guirnalda de banderines. Toques de decoración también en baño, dormitorio, jugar y cocina.
+- **Cocina pulida:** plátano grueso y claro, toda la comida reconocible de un vistazo, contenedores de reciclaje enteros en pantalla con su nombre legible y más aire alrededor del búho en todas las habitaciones: alas, gorro, gafas y accesorios se ven enteros siempre.
+
 ## Novedades v1.8.5
 
 - **Cocina nueva:** el búho en el centro, de pie en el suelo, y la comida a los lados en estanterías: plátano, manzanas, bocadillo y queso a la izquierda; zanahoria, fresas, leche y galleta a la derecha. Toca una comida o arrástrala hasta el búho para dársela; cada una cuesta 1 de comida ganada leyendo o reciclando, y el búho dice su nombre con la voz de cuento. Los contenedores de reciclaje quedan abajo a los lados, accesibles sin tapar al búho.
