@@ -4,7 +4,7 @@ App Android de lectura para niños: un búho dice la vocal, sílaba, palabra o f
 
 ## Instalar
 
-1. Descarga `a-leer.apk` de este repositorio en la tablet o móvil Android.
+1. Si ya tienes la app, se actualiza sola. Para instalarla por primera vez, pide la APK a Jesus (en este repo va codificada en `a-leer.apk.b64` para la actualización automática).
 2. Ábrela y permite «Instalar aplicaciones desconocidas» para el navegador si Android lo pide.
 3. Abre «¡A leer!», acepta el permiso de micrófono y a leer. Necesita internet para el reconocimiento de voz de Google.
 
