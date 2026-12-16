@@ -14,6 +14,10 @@ Requiere Android 8.1 o superior.
 
 La app comprueba `version.json` de este repositorio al abrir. Si hay una versión nueva, la descarga sola (desde `a-leer.apk.b64`, que la app decodifica) y abre el instalador: solo hay que pulsar «Instalar». No borres el archivo `.b64`: es el que usa la actualización automática.
 
+## Novedades v1.8.4
+
+- **La misma voz natural en todo:** el paquete de voz pasa a v3 (mismas 572 locuciones) y la app lo descarga de nuevo una sola vez, sin caché y con reintentos automáticos. Así, si en la tablet había quedado el paquete anterior o una descarga mezclada por la caché de GitHub, deja de caer a la voz robótica de la tablet en la casita y suena la voz de cuentacuentos en niveles y habitaciones.
+
 ## Novedades v1.8.3
 
 - **Baño de verdad:** el búho dentro de la bañera, cabeza y cuerpo sobre el agua. Esponja grande para arrastrar y frotar (sale espuma y sube la limpieza) y cabezal de ducha arriba: tocarlo echa agua y aclara la espuma. Patito flotando.
