@@ -14,6 +14,16 @@ Requiere Android 8.1 o superior.
 
 La app comprueba `version.json` de este repositorio al abrir. Si hay una versión nueva, la descarga sola (desde `a-leer.apk.b64`, que la app decodifica) y abre el instalador: solo hay que pulsar «Instalar». No borres el archivo `.b64`: es el que usa la actualización automática.
 
+## Novedades v1.8.3
+
+- **Baño de verdad:** el búho dentro de la bañera, cabeza y cuerpo sobre el agua. Esponja grande para arrastrar y frotar (sale espuma y sube la limpieza) y cabezal de ducha arriba: tocarlo echa agua y aclara la espuma. Patito flotando.
+- **Dormir en la cama:** acostado sobre la almohada y tapado con la manta hasta el pecho, con Zzz. Despierto, sentado en la cama o de pie en el suelo: nada flota en ninguna habitación.
+- **Pelota con el dedo:** en jugar, el búho está en la alfombra con la pelota a su lado; se arrastra y se suelta con inercia y rebote, y si toca al búho salta contento y la devuelve.
+- **Comida clara:** contador de manzanas bien visible; se gana leyendo bien y reciclando bien. Sin comida, el búho pide leer un poquito y un libro con flecha invita a ir a los niveles.
+- **Cara triste:** si una barra está baja, el búho se pone triste (ojos caídos, alas bajas, lagrimita) y pide lo que necesita; al cuidarlo vuelve a contento.
+- **Alas sin cortar:** margen de dibujo alrededor del búho en salto, juego, celebración, casita y actividad.
+- **Una sola pantalla:** al cambiar de habitación o pantalla la anterior se oculta de verdad, sin fundidos: ya no asoma nada detrás.
+
 ## Novedades v1.8.2
 
 - **Voz natural también en la casita:** saludos de cada habitación, pedir comida/sueño/baño/juego cuando una barra está baja, gracias al comer, bañarse, dormir y jugar, y felicitación/pista al reciclar, todo con la misma voz pregrabada. Paquete de voz v2 (572 locuciones): la app lo descarga una vez al abrir, con progreso en el menú.
