@@ -14,12 +14,10 @@ Requiere Android 8.1 o superior.
 
 La app comprueba `version.json` de este repositorio al abrir. Si hay una versión nueva, la descarga sola (desde `a-leer.apk.b64`, que la app decodifica) y abre el instalador: solo hay que pulsar «Instalar». No borres el archivo `.b64`: es el que usa la actualización automática.
 
-## Novedades v1.9.1
+## Novedades v2.0.0
 
-- **Números hasta el 50**, con manzanas para contar en grupos de 10.
-- **Palabras sencillas:** fuera «wifi» y otros ejemplos difíciles; ejemplos concretos para 5 años.
-- **Grabar el nombre** en Padres: se graba con el micrófono de la tablet, se guarda solo en la app y suena dentro de los saludos con la misma voz.
-- Misma voz de siempre, con pronunciación pulida en palabras dudosas.
+- **Niveles por edades:** en Padres se elige la edad (3, 4, 5, 6 o 7+). Solo lectura: imagen grande y palabra o frase, el niño lee en voz alta y el búho comprueba. Hasta 4 años el búho dicta primero; desde 5 lee solo y la ayuda llega a los 3 intentos (pista con la primera sílaba y lectura lenta para repetir).
+- **Más tranquilo:** música apagada por defecto, efectos suaves y cortos, volumen de música en Padres y «modo tranquilo» que deja solo la voz.
 
 ## Novedades v1.9.0
 
