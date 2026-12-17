@@ -14,6 +14,18 @@ Requiere Android 8.1 o superior.
 
 La app comprueba `version.json` de este repositorio al abrir. Si hay una versión nueva, la descarga sola (desde `a-leer.apk.b64`, que la app decodifica) y abre el instalador: solo hay que pulsar «Instalar». No borres el archivo `.b64`: es el que usa la actualización automática.
 
+## Novedades v2.3.0
+
+- **Cocina nueva:** fuera las estanterías de comida de los lados; frigorífico grande a la izquierda con toda la comida dentro. Tócalo para abrirlo y toca o arrastra una comida hasta el búho. Los contenedores de reciclaje quedan enteros por encima de la navegación.
+- **Una sola voz:** la misma voz de cuento en toda la app, sin selector para cambiarla.
+- **Desde 5 años, solo leer:** sin imágenes, solo la letra o la palabra (en números, la cifra y su palabra). Con 3 y 4 años se quedan imagen y dictado.
+
+## Novedades v2.2.0
+
+- **Colores, Animales y Números** en todas las edades, con dificultad según la edad.
+- **Vocales solo la letra**, sin «E de elefante», y escucha automática sin botones.
+- **Casita con más contraste:** barras y bocadillo en su sitio, sofá, baño y cama definidos.
+
 ## Novedades v2.0.0
 
 - **Niveles por edades:** en Padres se elige la edad (3, 4, 5, 6 o 7+). Solo lectura: imagen grande y palabra o frase, el niño lee en voz alta y el búho comprueba. Hasta 4 años el búho dicta primero; desde 5 lee solo y la ayuda llega a los 3 intentos (pista con la primera sílaba y lectura lenta para repetir).
