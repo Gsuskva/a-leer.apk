@@ -14,6 +14,10 @@ Requiere Android 8.1 o superior.
 
 La app comprueba `version.json` de este repositorio al abrir. Si hay una versión nueva, la descarga sola (desde `a-leer.apk.b64`, que la app decodifica) y abre el instalador: solo hay que pulsar «Instalar». No borres el archivo `.b64`: es el que usa la actualización automática.
 
+## Novedades v2.3.1
+
+- **Bombilla de pista:** arriba en la pantalla de lectura, siempre disponible. Al tocarla, la palabra se ilumina sílaba a sílaba y la voz la pronuncia despacio y luego entera; después vuelve a escuchar sola. No cuenta como fallo y se puede pedir otra vez. Con 3 y 4 años la bombilla es más grande y pulsa para que se vea.
+
 ## Novedades v2.3.0
 
 - **Cocina nueva:** fuera las estanterías de comida de los lados; frigorífico grande a la izquierda con toda la comida dentro. Tócalo para abrirlo y toca o arrastra una comida hasta el búho. Los contenedores de reciclaje quedan enteros por encima de la navegación.
