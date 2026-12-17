@@ -14,6 +14,12 @@ Requiere Android 8.1 o superior.
 
 La app comprueba `version.json` de este repositorio al abrir. Si hay una versión nueva, la descarga sola (desde `a-leer.apk.b64`, que la app decodifica) y abre el instalador: solo hay que pulsar «Instalar». No borres el archivo `.b64`: es el que usa la actualización automática.
 
+## Novedades v2.3.3
+
+- **Tarjetas de juegos bien puestas:** en la habitación de jugar, «Vuela, búho» y «Parejas» se ven como en el menú Juegos, con icono, subtítulo completo y récord, sin tapar la ventana ni las barras.
+- **Colores estables:** fuera el lavado de color al cambiar de pantalla y las bandas de degradado.
+- **Actualización al momento:** la comprobación ya no usa la caché de GitHub.
+
 ## Novedades v2.3.2
 
 - **Juegos en el inicio:** botón «Juegos» arriba con menú para «Vuela, búho» y «Parejas», con sus récords.
